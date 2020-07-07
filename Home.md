@@ -1,0 +1,1 @@
+Welcome to the True Timer Lite![Icon](/Users/nakshatarsingh/Documents/nak/workspace/Nak/My_Apps/True Timer/docs/Images.xcassets/iOS App Store Icon/True-Timer-1024x1024_1024.png)
